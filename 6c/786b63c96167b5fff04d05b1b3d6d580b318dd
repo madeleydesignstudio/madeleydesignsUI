@@ -1,0 +1,129 @@
+.gitignore
+  s_7b3af1b8a8f5c8::t_387ddf6fae9ec2 1-11
+lib/site.ts
+  s_7b3af1b8a8f5c8::t_387ddf6fae9ec2 1-47
+README.md
+  s_7b3af1b8a8f5c8::t_5970069349cb1c 1-50
+cloudflare.config.ts
+  s_7b3af1b8a8f5c8::t_db94a49b422ed5 1-19
+app/docs/page.tsx
+  s_7b3af1b8a8f5c8::t_f5d6d9e0cbc346 1-5
+app/globals.css
+  s_7b3af1b8a8f5c8::t_f638f53a3042ed 1-140
+app/llms-full.txt/route.ts
+  s_7b3af1b8a8f5c8::t_55f51b2d64b5af 1-7
+app/llms.txt/route.ts
+  s_7b3af1b8a8f5c8::t_a9ad034b74c4d4 1-7
+app/md/[slug]/route.ts
+  s_7b3af1b8a8f5c8::t_e0c7cc3f76ef52 1-18
+app/not-found.tsx
+  s_7b3af1b8a8f5c8::t_74f5998a8a8c38 1-27
+app/page.tsx
+  s_7b3af1b8a8f5c8::t_a1844157577088 1-217
+app/robots.ts
+  s_7b3af1b8a8f5c8::t_9669b43a9186a5 1-7
+app/sitemap.ts
+  s_7b3af1b8a8f5c8::t_37ad8cace3cbdf 1-12
+bun.lock
+  s_7b3af1b8a8f5c8::t_4195933ba30b7d 1-1049
+components/demos/pipeline-demo.tsx
+  s_7b3af1b8a8f5c8::t_a21007cf8d1fc7 1-46
+components/demos/ruled-reveal-demo.tsx
+  s_7b3af1b8a8f5c8::t_f78e025ad127b2 1-24
+components/site/component-cell.tsx
+  s_7b3af1b8a8f5c8::t_d8925efc78f636 1-36
+components/site/mini-previews.tsx
+  s_7b3af1b8a8f5c8::t_444afe39d42c17 1-119
+components/site/preview.tsx
+  s_7b3af1b8a8f5c8::t_bd4b810f3e5e59 1-99
+components/site/search.tsx
+  s_7b3af1b8a8f5c8::t_2fd32a5cd4c050 1-262
+lib/docs.ts
+  s_7b3af1b8a8f5c8::t_d282d8dec3545c 1-577
+next.config.ts
+  s_7b3af1b8a8f5c8::t_c1f3a75e35467b 1-9
+package.json
+  s_7b3af1b8a8f5c8::t_dc053e0d072a45 1-40
+postcss.config.mjs
+  s_7b3af1b8a8f5c8::t_4ecd6cbe6b2384 1-7
+public/favicon.svg
+  s_7b3af1b8a8f5c8::t_b45853a92377c5 1
+registry.json
+  s_7b3af1b8a8f5c8::t_8347b2520ac5f5 1-219
+registry/madeleydesigns/currency-switch/currency-switch.tsx
+  s_7b3af1b8a8f5c8::t_3fd12cb9121fdf 1-162
+registry/madeleydesigns/pipeline/pipeline.tsx
+  s_7b3af1b8a8f5c8::t_432edf8a639e1f 1-195
+registry/madeleydesigns/pixel-wipe/pixel-wipe.tsx
+  s_7b3af1b8a8f5c8::t_5bbcf663c5ece9 1-146
+registry/madeleydesigns/ruled-reveal/ruled-reveal.tsx
+  s_7b3af1b8a8f5c8::t_bd4956a6d80abd 1-129
+tsconfig.json
+  s_7b3af1b8a8f5c8::t_5777e53e24b81c 1-24
+vite-env.d.ts
+  s_7b3af1b8a8f5c8::t_c1135054cd2c71 1
+vite.config.ts
+  s_7b3af1b8a8f5c8::t_10bda4e4eee016 1-19
+app/components/page.tsx
+  s_7b3af1b8a8f5c8::t_5d61ce4a394cc1 1-60
+app/docs/[slug]/page.tsx
+  s_7b3af1b8a8f5c8::t_109d4a1fb79132 1-190
+app/layout.tsx
+  s_7b3af1b8a8f5c8::t_53c64557bec90d 1-81
+components/demos/currency-switch-demo.tsx
+  s_7b3af1b8a8f5c8::t_f1174bd1fd8097 1-31
+components/demos/drawing-register-demo.tsx
+  s_7b3af1b8a8f5c8::t_16e28666fed8cb 1-18
+components/demos/index.ts
+  s_7b3af1b8a8f5c8::t_6857f4db226f9f 1-28
+components/demos/pixel-wipe-demo.tsx
+  s_7b3af1b8a8f5c8::t_dd12ef4d165359 1-42
+components/demos/receipt-panel-demo.tsx
+  s_7b3af1b8a8f5c8::t_231cfe7cbed0c0 1-67
+components/site/catalogue-grid.tsx
+  s_7b3af1b8a8f5c8::t_9e0ae1cc82ac01 1-46
+components/site/code-block.tsx
+  s_7b3af1b8a8f5c8::t_8b9100a20794ec 1-55
+components/site/copy-button.tsx
+  s_7b3af1b8a8f5c8::t_52e51959c961d3 1-44
+components/site/copy-page.tsx
+  s_7b3af1b8a8f5c8::t_dbc05ed5891261 1-109
+components/site/doc-blocks.tsx
+  s_7b3af1b8a8f5c8::t_f660130459aa6a 1-225
+components/site/footer.tsx
+  s_7b3af1b8a8f5c8::t_ace2ff62804a85 1-23
+components/site/header.tsx
+  s_7b3af1b8a8f5c8::t_c4ba2355e26c69 1-209
+components/site/icons.tsx
+  s_7b3af1b8a8f5c8::t_59377c48361b57 1-50
+components/site/status-pill.tsx
+  s_7b3af1b8a8f5c8::t_959c01be4e2609 1-22
+components/site/tabs.tsx
+  s_7b3af1b8a8f5c8::t_8ede242697069f 1-80
+components/site/theme.tsx
+  s_7b3af1b8a8f5c8::t_a298b967784436 1-109
+lib/markdown.ts
+  s_7b3af1b8a8f5c8::t_f3e0a0ce32255e 1-95
+lib/utils.ts
+  s_7b3af1b8a8f5c8::t_0d8e9ddb4780e3 1-6
+registry/madeleydesigns/drawing-register/drawing-register.tsx
+  s_7b3af1b8a8f5c8::t_ac454afb396e45 1-133
+registry/madeleydesigns/receipt-panel/receipt-panel.tsx
+  s_7b3af1b8a8f5c8::t_11f509e2fbb175 1-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6c786b63c96167b5fff04d05b1b3d6d580b318dd",
+  "prompts": {},
+  "sessions": {
+    "s_7b3af1b8a8f5c8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa878e73-6aad-4aa3-ad08-41730f0642a1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "danielcmadeley <daniel@madeleydesignstudio.org>"
+    }
+  }
+}
