@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "@fontsource-variable/gabarito";
+@import "@fontsource-variable/jetbrains-mono";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * madeleydesignsUI theme. The same values ship as the @madeleydesigns/theme
+ * registry item (registry.json); change one, change the other.
+ */
+:root {
+  --radius: 0.25rem;
+  --background: #f8eacd;
+  --foreground: #353535;
+  --card: #fde9c1;
+  --card-foreground: #353535;
+  --popover: #f8eacd;
+  --popover-foreground: #353535;
+  --primary: #ba0000;
+  --primary-foreground: #f8eacd;
+  --secondary: #fde9c1;
+  --secondary-foreground: #353535;
+  --muted: #fde9c1;
+  --muted-foreground: #6e5f52;
+  --accent: #fde9c1;
+  --accent-foreground: #353535;
+  --destructive: #ba0000;
+  --border: #e2be9c;
+  --input: #e2be9c;
+  --ring: #353535;
+  --rule: #ecaf91;
+  --strong: #353535;
+  --strong-foreground: #f8eacd;
+  --code: #2a2523;
+  --code-foreground: #f8eacd;
+  --primary-text: #ba0000;
+  --primary-deep: #9e0000;
+  --ok: #9bb58e;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #2a2523;
+  --foreground: #f8eacd;
+  --card: #353535;
+  --card-foreground: #f8eacd;
+  --popover: #2a2523;
+  --popover-foreground: #f8eacd;
+  --primary: #ba0000;
+  --primary-foreground: #f8eacd;
+  --secondary: #353535;
+  --secondary-foreground: #f8eacd;
+  --muted: #353535;
+  --muted-foreground: rgb(248 234 205 / 0.62);
+  --accent: #353535;
+  --accent-foreground: #f8eacd;
+  --border: rgb(248 234 205 / 0.14);
+  --input: rgb(248 234 205 / 0.14);
+  --ring: #f8eacd;
+  --rule: rgb(236 175 145 / 0.45);
+  --strong: #1d1917;
+  --strong-foreground: #f8eacd;
+  --code: #1d1917;
+  --code-foreground: #f8eacd;
+  /* Lighter than coral so small red text keeps 4.5:1 on forge-black. */
+  --primary-text: #ee7c6c;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Gabarito Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-rule: var(--rule);
+  --color-strong: var(--strong);
+  --color-strong-foreground: var(--strong-foreground);
+  --color-code: var(--code);
+  --color-code-foreground: var(--code-foreground);
+  --color-primary-text: var(--primary-text);
+  --color-primary-deep: var(--primary-deep);
+  --color-ok: var(--ok);
+  --radius-sm: 3px;
+  --radius-md: var(--radius);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    margin: 0;
+    min-height: 100svh;
+  }
+  a {
+    color: inherit;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--primary);
+    color: var(--primary-foreground);
+  }
+}
+
+@utility pixelated {
+  image-rendering: pixelated;
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

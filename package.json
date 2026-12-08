@@ -1,0 +1,40 @@
+{
+  "name": "madeleydesignsui",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "bun@1.4.2",
+  "dependencies": {
+    "@fontsource-variable/gabarito": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@vinext/cloudflare": "^1.5.1",
+    "clsx": "^2.1.1",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-server-dom-webpack": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "vinext": "^1.4.8"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.10",
+    "@tailwindcss/postcss": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-rsc": "^0.5.41",
+    "cf": "^1.0.0-rc.8",
+    "shadcn": "^4.24.1",
+    "tailwindcss": "latest",
+    "typescript": "latest",
+    "vite": "8.3.0"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "shadcn build && vite dev",
+    "build": "shadcn build && vite build",
+    "start": "vite preview",
+    "deploy": "vinext-cloudflare deploy",
+    "registry:build": "shadcn build",
+    "typecheck": "cf workers types >/dev/null 2>&1; tsc --noEmit"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "madeleydesigns",
+  "homepage": "https://ui.madeleydesignstudio.com",
+  "items": [
+    {
+      "name": "theme",
+      "type": "registry:theme",
+      "title": "madeleydesignsUI theme",
+      "description": "Cream sheet, hairlines and studio red, light and dark, mapped to shadcn tokens. Fonts: Gabarito and JetBrains Mono.",
+      "cssVars": {
+        "theme": {
+          "font-sans": "\"Gabarito Variable\", ui-sans-serif, system-ui, sans-serif",
+          "font-mono": "\"JetBrains Mono Variable\", ui-monospace, monospace",
+          "color-rule": "var(--rule)",
+          "color-strong": "var(--strong)",
+          "color-strong-foreground": "var(--strong-foreground)",
+          "color-code": "var(--code)",
+          "color-code-foreground": "var(--code-foreground)",
+          "color-primary-text": "var(--primary-text)",
+          "color-ok": "var(--ok)"
+        },
+        "light": {
+          "background": "#f8eacd",
+          "foreground": "#353535",
+          "card": "#fde9c1",
+          "card-foreground": "#353535",
+          "popover": "#f8eacd",
+          "popover-foreground": "#353535",
+          "primary": "#ba0000",
+          "primary-foreground": "#f8eacd",
+          "secondary": "#fde9c1",
+          "secondary-foreground": "#353535",
+          "muted": "#fde9c1",
+          "muted-foreground": "#6e5f52",
+          "accent": "#fde9c1",
+          "accent-foreground": "#353535",
+          "destructive": "#ba0000",
+          "border": "#e2be9c",
+          "input": "#e2be9c",
+          "ring": "#353535",
+          "radius": "0.25rem",
+          "rule": "#ecaf91",
+          "strong": "#353535",
+          "strong-foreground": "#f8eacd",
+          "primary-text": "#ba0000",
+          "code": "#2a2523",
+          "code-foreground": "#f8eacd",
+          "ok": "#9bb58e"
+        },
+        "dark": {
+          "background": "#2a2523",
+          "foreground": "#f8eacd",
+          "card": "#353535",
+          "card-foreground": "#f8eacd",
+          "popover": "#2a2523",
+          "popover-foreground": "#f8eacd",
+          "primary": "#ba0000",
+          "primary-foreground": "#f8eacd",
+          "secondary": "#353535",
+          "secondary-foreground": "#f8eacd",
+          "muted": "#353535",
+          "muted-foreground": "rgb(248 234 205 / 0.62)",
+          "accent": "#353535",
+          "accent-foreground": "#f8eacd",
+          "destructive": "#ba0000",
+          "border": "rgb(248 234 205 / 0.14)",
+          "input": "rgb(248 234 205 / 0.14)",
+          "ring": "#f8eacd",
+          "rule": "rgb(236 175 145 / 0.45)",
+          "strong": "#1d1917",
+          "strong-foreground": "#f8eacd",
+          "primary-text": "#ee7c6c",
+          "code": "#1d1917",
+          "code-foreground": "#f8eacd",
+          "ok": "#9bb58e"
+        }
+      }
+    },
+    {
+      "name": "pipeline",
+      "type": "registry:ui",
+      "title": "Pipeline",
+      "description": "A step track for processes with a clear order. The current step is red; done steps keep a red rule; the rest wait on a hairline.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/pipeline/pipeline.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-rule": "var(--rule)",
+          "color-primary-text": "var(--primary-text)"
+        },
+        "light": {
+          "rule": "#ecaf91",
+          "primary-text": "#ba0000"
+        },
+        "dark": {
+          "rule": "rgb(236 175 145 / 0.45)",
+          "primary-text": "#ee7c6c"
+        }
+      }
+    },
+    {
+      "name": "receipt-panel",
+      "type": "registry:ui",
+      "title": "Receipt Panel",
+      "description": "A live summary whose rows fill in as you answer and jump back to edit, with an estimate that updates in place.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/receipt-panel/receipt-panel.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-rule": "var(--rule)",
+          "color-strong": "var(--strong)",
+          "color-strong-foreground": "var(--strong-foreground)",
+          "color-primary-text": "var(--primary-text)"
+        },
+        "light": {
+          "rule": "#ecaf91",
+          "strong": "#353535",
+          "strong-foreground": "#f8eacd",
+          "primary-text": "#ba0000"
+        },
+        "dark": {
+          "rule": "rgb(236 175 145 / 0.45)",
+          "strong": "#1d1917",
+          "strong-foreground": "#f8eacd",
+          "primary-text": "#ee7c6c"
+        }
+      }
+    },
+    {
+      "name": "currency-switch",
+      "type": "registry:ui",
+      "title": "Currency Switch",
+      "description": "GBP, USD and EUR as a segmented radio group, with a hook that picks the visitor's currency.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/currency-switch/currency-switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pixel-wipe",
+      "type": "registry:ui",
+      "title": "Pixel Wipe",
+      "description": "Page and section transitions in stepped red tiles. Pure CSS animation; swaps instantly with reduced motion.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/pixel-wipe/pixel-wipe.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "ruled-reveal",
+      "type": "registry:ui",
+      "title": "Ruled Reveal",
+      "description": "Hairlines draw across, then the cells fill, when a block scrolls into view. Nothing is hidden without JavaScript.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/ruled-reveal/ruled-reveal.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "drawing-register",
+      "type": "registry:ui",
+      "title": "Drawing Register",
+      "description": "Drawing numbers, revisions, status and issue dates in a plain, accessible table.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/drawing-register/drawing-register.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-rule": "var(--rule)",
+          "color-primary-text": "var(--primary-text)"
+        },
+        "light": {
+          "rule": "#ecaf91",
+          "primary-text": "#ba0000"
+        },
+        "dark": {
+          "rule": "rgb(236 175 145 / 0.45)",
+          "primary-text": "#ee7c6c"
+        }
+      }
+    }
+  ]
+}
