@@ -1,0 +1,149 @@
+components/demos/marquee-demo.tsx
+  s_7b3af1b8a8f5c8::t_e5651c98de1da2 1-15
+components/ui/pipeline.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+registry/madeleydesigns/combobox/combobox.tsx
+  s_7b3af1b8a8f5c8::t_2df5343ad40a2c 108-114
+  s_7b3af1b8a8f5c8::t_703468346e454d 1-63,65,67-107,115-128
+  s_7b3af1b8a8f5c8::t_1d751c6434ce98 64,66
+app/not-found.tsx
+  s_7b3af1b8a8f5c8::t_3563473a5aa020 9
+registry/madeleydesigns/code-panel/code-panel-view.tsx
+  s_7b3af1b8a8f5c8::t_861918756bd66c 1-102
+components/ui/combobox.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/ui/marquee.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/ui/number-ticker.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/demos/code-panel-demo.tsx
+  s_7b3af1b8a8f5c8::t_e5651c98de1da2 1-28
+components/ui/ruled-reveal.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+registry/blocks/pricing/pricing.tsx
+  s_7b3af1b8a8f5c8::t_8f6240bf81c539 1-76,78-95
+  s_7b3af1b8a8f5c8::t_079b43a41b997c 77
+registry/blocks/drawing-schedule/drawing-schedule.tsx
+  s_7b3af1b8a8f5c8::t_a4f784e1abfaa4 1-89
+registry/blocks/project-board/project-board.tsx
+  s_7b3af1b8a8f5c8::t_41cc70195891e0 1-106
+app/sitemap.ts
+  s_7b3af1b8a8f5c8::t_8fabb0ef6169b8 10
+README.md
+  s_7b3af1b8a8f5c8::t_a08d153efae684 29,42-43,48
+package.json
+  s_7b3af1b8a8f5c8::t_fed964d411a959 13
+  s_7b3af1b8a8f5c8::t_680ddc269a0537 7-10,14,17,21
+registry/madeleydesigns/split-statement/split-statement.tsx
+  s_7b3af1b8a8f5c8::t_655c9073a2b56c 1-64
+app/globals.css
+  s_7b3af1b8a8f5c8::t_b99221ab2a0fa6 39-41,70,103-104
+components/demos/combobox-demo.tsx
+  s_7b3af1b8a8f5c8::t_e5651c98de1da2 1-26
+components/ui/receipt-panel.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/ui/status-pill.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+registry/madeleydesigns/number-ticker/number-ticker.tsx
+  s_7b3af1b8a8f5c8::t_1b23754bdb1e5b 1-78
+  s_7b3af1b8a8f5c8::t_088b31ff280bae 79-84
+app/layout.tsx
+  s_7b3af1b8a8f5c8::t_3563473a5aa020 82
+  s_7b3af1b8a8f5c8::t_8fabb0ef6169b8 6,64-71
+  s_7b3af1b8a8f5c8::t_1d7639343211b0 84
+  s_7b3af1b8a8f5c8::t_517d3bd41e95fe 72
+components/site/mini-previews.tsx
+  s_7b3af1b8a8f5c8::t_abc698afc12681 5-10,111-161,177-255
+registry/blocks/studio-hero/studio-hero.tsx
+  s_7b3af1b8a8f5c8::t_d4c041478af43f 1-12,14-20,22-58
+  s_7b3af1b8a8f5c8::t_67aaf1d4339053 13,21
+components/ui/data-table.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/site/header.tsx
+  s_7b3af1b8a8f5c8::t_54e4e1efd76cc5 13,16,18,38-41,59-64,67-93,97-98,100,102-132,135,137,139-147,153
+components/ui/pixel-wipe.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/site/theme.tsx
+  s_7b3af1b8a8f5c8::t_7fc732f299020f 110-143
+app/docs/[slug]/page.tsx
+  s_7b3af1b8a8f5c8::t_3563473a5aa020 80,86,170
+components/demos/data-table-demo.tsx
+  s_7b3af1b8a8f5c8::t_e5651c98de1da2 1-46
+lib/site.ts
+  s_7b3af1b8a8f5c8::t_dc0cd179b8ecf7 10,13,29-31,37-48,55
+components/ui/drawing-register.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/site/preview.tsx
+  s_7b3af1b8a8f5c8::t_1e73e6c55bd506 17,22-23,93
+components/demos/index.ts
+  s_7b3af1b8a8f5c8::t_49ee32afa7060a 15-30,44-51
+registry/madeleydesigns/data-table/data-table.tsx
+  s_7b3af1b8a8f5c8::t_2df5343ad40a2c 148
+  s_7b3af1b8a8f5c8::t_7e5f5e1f39fdf1 1-121,123-147,149-153,155-214
+  s_7b3af1b8a8f5c8::t_924910a5beb67b 122,154
+registry/madeleydesigns/marquee/marquee.tsx
+  s_7b3af1b8a8f5c8::t_4eccef14ea1c8b 1-80
+app/page.tsx
+  s_7b3af1b8a8f5c8::t_29e7351a85dd95 18,38,99,103
+  s_7b3af1b8a8f5c8::t_3563473a5aa020 46
+registry/madeleydesigns/status-pill/status-pill.tsx
+  s_7b3af1b8a8f5c8::t_a3fa9113cb9961 1-49
+lib/blocks.ts
+  s_7b3af1b8a8f5c8::t_1e73e6c55bd506 1-61
+lib/docs.ts
+  s_7b3af1b8a8f5c8::t_29e7351a85dd95 73
+  s_7b3af1b8a8f5c8::t_dc0cd179b8ecf7 34,545
+  s_7b3af1b8a8f5c8::t_bca81617e5502d 2,547-550
+components/blocks/index.ts
+  s_7b3af1b8a8f5c8::t_1e73e6c55bd506 1-21
+lib/docs-library.ts
+  s_7b3af1b8a8f5c8::t_0b88e988b10481 1-376
+components/ui/currency-switch.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/ui/code-panel.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/demos/split-statement-demo.tsx
+  s_7b3af1b8a8f5c8::t_e5651c98de1da2 1-14
+lib/markdown.ts
+  s_7b3af1b8a8f5c8::t_8fabb0ef6169b8 3,90-95
+components/ui/split-statement.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+components/demos/kanban-demo.tsx
+  s_7b3af1b8a8f5c8::t_e5651c98de1da2 1-40
+registry/blocks/code-example/code-example.tsx
+  s_7b3af1b8a8f5c8::t_d4c041478af43f 1-51
+registry/madeleydesigns/kanban/kanban.tsx
+  s_7b3af1b8a8f5c8::t_e8cc9cf68eab99 1-244
+components/demos/number-ticker-demo.tsx
+  s_7b3af1b8a8f5c8::t_e5651c98de1da2 1-24
+registry/madeleydesigns/code-panel/code-panel.tsx
+  s_7b3af1b8a8f5c8::t_2ed7cce050c393 1-80
+app/blocks/page.tsx
+  s_7b3af1b8a8f5c8::t_89752a36072cb4 45
+  s_7b3af1b8a8f5c8::t_e7dbe9ebc70b19 1-44,46-106
+components/demos/status-pill-demo.tsx
+  s_7b3af1b8a8f5c8::t_e5651c98de1da2 1-15
+components/ui/kanban.tsx
+  s_7b3af1b8a8f5c8::t_bcf74f6d488e1d 1-2
+registry.json
+  s_7b3af1b8a8f5c8::t_b842150fa79605 410-493
+  s_7b3af1b8a8f5c8::t_bd4281c7ad530c 217-409
+bun.lock
+  s_7b3af1b8a8f5c8::t_f1019378a4aa07 8-11,14-15,18,22,95-96,103-106,131-138,149-156,289-304,343-350,357-358,361-362,369-370,413-414,501-502,507-510,525-526,563-564,567-568,621-622,645-648,651-652,741-742,747-756,773-778,795-798,841-842,853-858,861-862,889-890,905-906,915-916,947-948,971-980,987-988,993-996,1037-1038
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9e2ed01ab9c93a25eccbe14663255858b033b981",
+  "prompts": {},
+  "sessions": {
+    "s_7b3af1b8a8f5c8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa878e73-6aad-4aa3-ad08-41730f0642a1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "danielcmadeley <daniel@madeleydesignstudio.org>"
+    }
+  }
+}
