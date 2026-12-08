@@ -36,6 +36,9 @@
   --primary-text: #ba0000;
   --primary-deep: #9e0000;
   --ok: #9bb58e;
+  /* Site chrome: the band the page sheet sits in. */
+  --frame: #ecd6ad;
+  --header: 3.5rem;
   color-scheme: light;
 }
 
@@ -64,6 +67,7 @@
   --code-foreground: #f8eacd;
   /* Lighter than coral so small red text keeps 4.5:1 on forge-black. */
   --primary-text: #ee7c6c;
+  --frame: #1d1917;
   color-scheme: dark;
 }
 
@@ -96,6 +100,8 @@
   --color-primary-text: var(--primary-text);
   --color-primary-deep: var(--primary-deep);
   --color-ok: var(--ok);
+  --color-frame: var(--frame);
+  --spacing-header: var(--header);
   --radius-sm: 3px;
   --radius-md: var(--radius);
 }

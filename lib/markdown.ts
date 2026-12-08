@@ -1,5 +1,6 @@
 import { docs, docSections, type Block, type Doc } from "@/lib/docs"
 import { site } from "@/lib/site"
+import { blocks } from "./blocks"
 
 const absolute = (text: string) =>
   text.replace(/\]\((\/[^)]*)\)/g, (_, path: string) => `](${site.url}${path})`)
@@ -86,6 +87,12 @@ export function llmsIndex() {
       lines.push(`- [${doc.title}](${site.url}/docs/${doc.slug}.md): ${doc.description}`)
     lines.push("")
   }
+  lines.push("## Blocks", "")
+  for (const block of blocks)
+    lines.push(
+      `- ${block.name} (\`${site.registryNamespace}/${block.slug}\`): ${block.description} Built from ${block.uses.join(", ")}. Preview: ${site.url}/blocks#${block.slug}`
+    )
+  lines.push("")
   lines.push("## Optional", "", `- [Everything in one file](${site.url}/llms-full.txt)`, "")
   return lines.join("\n")
 }

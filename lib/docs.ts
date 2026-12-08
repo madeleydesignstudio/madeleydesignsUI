@@ -1,4 +1,5 @@
 import { catalogue, site, type Status } from "@/lib/site"
+import { libraryDocs } from "./docs-library"
 
 /*
  * Every docs page is a list of blocks. The page renders them as HTML and
@@ -30,7 +31,7 @@ export type Block =
     }
   | { type: "notes"; accessibility: string[]; motion: string[] }
 
-export type Section = "Get started" | "Motion" | "Interface" | "Engineering"
+export type Section = "Get started" | "Motion" | "Interface" | "Forms" | "Data" | "Code" | "Engineering"
 
 export type Doc = {
   slug: string
@@ -69,7 +70,7 @@ const gettingStarted: Doc[] = [
           "Our look, your tokens. Every colour, radius and font is a CSS variable mapped to shadcn's tokens, so one file rethemes the lot.",
           "Motion with a job. Animation explains a change of state. Every component documents what it does with reduced motion, and does it.",
           "Accessible first. Keyboard paths, focus states and ARIA are written down on every page.",
-          "Small on purpose. The first six need nothing but React and Tailwind. When a component needs Motion or GSAP, its page says so.",
+          "Built on good libraries. Motion, dnd-kit, TanStack Table, Base UI and Shiki where they earn it; plain React and CSS where they do not. Each page says what it installs.",
         ],
       },
       { type: "h2", text: "Start here", id: "start" },
@@ -541,9 +542,12 @@ const components: Doc[] = [
   },
 ]
 
-export const docs: Doc[] = [...gettingStarted, ...components]
+export const docSections: Section[] = ["Get started", "Motion", "Interface", "Forms", "Data", "Code", "Engineering"]
 
-export const docSections: Section[] = ["Get started", "Motion", "Interface", "Engineering"]
+// Sorted by section so Previous and Next follow the sidebar.
+export const docs: Doc[] = [...gettingStarted, ...components, ...libraryDocs].sort(
+  (a, b) => docSections.indexOf(a.section) - docSections.indexOf(b.section)
+)
 
 export function getDoc(slug: string) {
   return docs.find((doc) => doc.slug === slug)

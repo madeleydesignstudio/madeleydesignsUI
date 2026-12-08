@@ -14,10 +14,13 @@ import { CodeBlock } from "./code-block"
 export function Preview({
   source,
   file,
+  bleed = false,
   children,
 }: {
   source: string
   file: string
+  /** Render edge to edge with no padding, for full blocks. */
+  bleed?: boolean
   children: React.ReactNode
 }) {
   const [tab, setTab] = useState<"preview" | "code">("preview")
@@ -87,7 +90,7 @@ export function Preview({
         <div
           key={run}
           data-reduced={reduced || undefined}
-          className="flex min-h-[340px] items-center justify-center bg-card px-6 py-12 md:px-16 data-reduced:[&_*]:animate-none! data-reduced:[&_*]:transition-none! data-reduced:[&_[data-slot=pixel-wipe]]:hidden"
+          className={cn(bleed ? "flex bg-background" : "flex min-h-[340px] items-center justify-center bg-card px-6 py-12 md:px-16", "data-reduced:[&_*]:animate-none! data-reduced:[&_*]:transition-none! data-reduced:[&_[data-slot=pixel-wipe]]:hidden")}
         >
           {children}
         </div>

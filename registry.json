@@ -214,6 +214,283 @@
           "primary-text": "#ee7c6c"
         }
       }
+    },
+    {
+      "name": "split-statement",
+      "type": "registry:ui",
+      "title": "Split Statement",
+      "description": "Headlines revealed line by line, each line rising out of its own mask. Built on motion; static with reduced motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/split-statement/split-statement.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "number-ticker",
+      "type": "registry:ui",
+      "title": "Number Ticker",
+      "description": "Counts up to a value in tabular figures, formatted with Intl. Built on motion; shows the final value with reduced motion.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/number-ticker/number-ticker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "marquee",
+      "type": "registry:ui",
+      "title": "Marquee",
+      "description": "A slow horizontal loop divided by hairlines. Pure CSS; pauses on hover and focus, stops with reduced motion.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/marquee/marquee.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "status-pill",
+      "type": "registry:ui",
+      "title": "Status Pill",
+      "description": "A forge-black pill with a coloured dot: live, new, waiting, blocked, archived.",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/status-pill/status-pill.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-ok": "var(--ok)",
+          "color-strong": "var(--strong)",
+          "color-strong-foreground": "var(--strong-foreground)",
+          "color-rule": "var(--rule)"
+        },
+        "light": {
+          "ok": "#9bb58e",
+          "strong": "#353535",
+          "strong-foreground": "#f8eacd",
+          "rule": "#ecaf91"
+        },
+        "dark": {
+          "ok": "#9bb58e",
+          "strong": "#1d1917",
+          "strong-foreground": "#f8eacd",
+          "rule": "rgb(236 175 145 / 0.45)"
+        }
+      }
+    },
+    {
+      "name": "combobox",
+      "type": "registry:ui",
+      "title": "Combobox",
+      "description": "A searchable select on Base UI. Type to filter, arrows to move, Enter to pick; string values in and out.",
+      "dependencies": [
+        "@base-ui/react"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/combobox/combobox.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-primary-text": "var(--primary-text)"
+        },
+        "light": {
+          "primary-text": "#ba0000"
+        },
+        "dark": {
+          "primary-text": "#ee7c6c"
+        }
+      }
+    },
+    {
+      "name": "kanban",
+      "type": "registry:ui",
+      "title": "Kanban",
+      "description": "Columns of cards you can drag between with pointer, touch or keyboard, with spoken announcements. Built on dnd-kit.",
+      "dependencies": [
+        "@dnd-kit/core",
+        "@dnd-kit/sortable",
+        "@dnd-kit/utilities"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/kanban/kanban.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "data-table",
+      "type": "registry:ui",
+      "title": "Data Table",
+      "description": "A ruled table on TanStack Table v9 with sortable headers, search and pages.",
+      "dependencies": [
+        "@tanstack/react-table"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/data-table/data-table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "code-panel",
+      "type": "registry:ui",
+      "title": "Code Panel",
+      "description": "Forge-black code with file tabs, marked lines and copy, highlighted on the server by Shiki's JavaScript engine.",
+      "dependencies": [
+        "shiki",
+        "@shikijs/langs"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/madeleydesigns/code-panel/code-panel.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/madeleydesigns/code-panel/code-panel-view.tsx",
+          "type": "registry:ui"
+        }
+      ],
+      "cssVars": {
+        "theme": {
+          "color-code": "var(--code)",
+          "color-code-foreground": "var(--code-foreground)",
+          "color-ok": "var(--ok)"
+        },
+        "light": {
+          "code": "#2a2523",
+          "code-foreground": "#f8eacd",
+          "ok": "#9bb58e"
+        },
+        "dark": {
+          "code": "#1d1917",
+          "code-foreground": "#f8eacd",
+          "ok": "#9bb58e"
+        }
+      }
+    },
+    {
+      "name": "project-board",
+      "type": "registry:block",
+      "title": "Project Board",
+      "description": "A project's board with a person filter, live counts and drag-and-drop cards.",
+      "registryDependencies": [
+        "https://ui.madeleydesignstudio.com/r/kanban.json",
+        "https://ui.madeleydesignstudio.com/r/combobox.json",
+        "https://ui.madeleydesignstudio.com/r/number-ticker.json",
+        "https://ui.madeleydesignstudio.com/r/status-pill.json"
+      ],
+      "files": [
+        {
+          "path": "registry/blocks/project-board/project-board.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "drawing-schedule",
+      "type": "registry:block",
+      "title": "Drawing Schedule",
+      "description": "Every drawing on a job: status counts, a discipline filter and a searchable table.",
+      "registryDependencies": [
+        "https://ui.madeleydesignstudio.com/r/data-table.json",
+        "https://ui.madeleydesignstudio.com/r/combobox.json",
+        "https://ui.madeleydesignstudio.com/r/status-pill.json"
+      ],
+      "files": [
+        {
+          "path": "registry/blocks/drawing-schedule/drawing-schedule.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "studio-hero",
+      "type": "registry:block",
+      "title": "Studio Hero",
+      "description": "An opening section: a line-by-line claim, two numbers that count up, and who it is for.",
+      "registryDependencies": [
+        "https://ui.madeleydesignstudio.com/r/split-statement.json",
+        "https://ui.madeleydesignstudio.com/r/number-ticker.json",
+        "https://ui.madeleydesignstudio.com/r/marquee.json"
+      ],
+      "files": [
+        {
+          "path": "registry/blocks/studio-hero/studio-hero.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "pricing",
+      "type": "registry:block",
+      "title": "Pricing",
+      "description": "Three ways to work together, priced in the visitor's currency.",
+      "registryDependencies": [
+        "https://ui.madeleydesignstudio.com/r/currency-switch.json",
+        "https://ui.madeleydesignstudio.com/r/number-ticker.json",
+        "https://ui.madeleydesignstudio.com/r/split-statement.json"
+      ],
+      "files": [
+        {
+          "path": "registry/blocks/pricing/pricing.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "code-example",
+      "type": "registry:block",
+      "title": "Code Example",
+      "description": "A feature explained beside the code that uses it, highlighted on the server.",
+      "registryDependencies": [
+        "https://ui.madeleydesignstudio.com/r/code-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/blocks/code-example/code-example.tsx",
+          "type": "registry:component"
+        }
+      ]
     }
   ]
 }

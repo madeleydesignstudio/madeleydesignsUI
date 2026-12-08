@@ -26,7 +26,7 @@ Agents can start from [llms.txt](https://ui.madeleydesignstudio.com/llms.txt). E
 
 ## Work on this repo
 
-The site is Next.js (App Router) running on [vinext](https://github.com/cloudflare/vinext), deployed to Cloudflare Workers.
+The site is Next.js (App Router) running on [vinext](https://github.com/cloudflare/vinext), deployed to Cloudflare Workers. Components build on [motion](https://motion.dev), [dnd-kit](https://dndkit.com), [TanStack Table](https://tanstack.com/table), [Base UI](https://base-ui.com) and [Shiki](https://shiki.style) where they need to.
 
 ```bash
 bun install
@@ -39,10 +39,13 @@ bun run deploy     # deploys to Cloudflare Workers
 Where things live:
 
 - `registry/madeleydesigns/*`: the component source that the CLI installs.
+- `registry/blocks/*`: blocks, whole sections built from the components. They import from `@/components/ui/*`, the path components install to.
+- `components/ui/*`: one-line re-exports of the registry source at those installed paths.
 - `registry.json`: the registry manifest. `shadcn build` writes it to `public/r/`, which is generated and not committed.
 - `lib/docs.ts`: every docs page, as structured blocks. It renders to HTML and Markdown.
 - `lib/site.ts`: the site settings and the component catalogue.
 - `components/demos/*`: the live previews on the docs pages.
+- `lib/blocks.ts`: the blocks catalogue. `components/blocks/index.ts` maps each block to its component and source.
 - `components/site/*`: the site's own UI.
 
 ## Licence

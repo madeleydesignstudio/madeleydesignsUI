@@ -107,3 +107,37 @@ export function ThemeSegmented() {
     </div>
   )
 }
+
+/** One button that flips light and dark, for the header. */
+export function ThemeToggle({ className }: { className?: string }) {
+  const { dark, choose } = useTheme()
+  return (
+    <button
+      type="button"
+      onClick={() => choose(dark ? "light" : "dark")}
+      aria-label={dark ? "Switch to light theme" : "Switch to dark theme"}
+      className={cn(
+        "grid size-8 cursor-pointer place-items-center rounded-md transition-colors duration-150 hover:bg-background/60",
+        className
+      )}
+    >
+      <svg aria-hidden="true" viewBox="0 0 16 16" className="size-4" fill="currentColor">
+        {dark ? (
+          <>
+            <rect x="6" y="6" width="4" height="4" />
+            <rect x="7" y="1" width="2" height="2" />
+            <rect x="7" y="13" width="2" height="2" />
+            <rect x="1" y="7" width="2" height="2" />
+            <rect x="13" y="7" width="2" height="2" />
+            <rect x="3" y="3" width="2" height="2" />
+            <rect x="11" y="11" width="2" height="2" />
+            <rect x="11" y="3" width="2" height="2" />
+            <rect x="3" y="11" width="2" height="2" />
+          </>
+        ) : (
+          <path d="M9.5 1.5A6.5 6.5 0 1 0 14.5 9 5 5 0 0 1 9.5 1.5Z" />
+        )}
+      </svg>
+    </button>
+  )
+}

@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next"
 import { Header } from "@/components/site/header"
 import { SearchPalette, type SearchItem } from "@/components/site/search"
 import { themeScript } from "@/components/site/theme"
+import { blocks } from "@/lib/blocks"
 import { docs, outline } from "@/lib/docs"
 import { site } from "@/lib/site"
 
@@ -60,6 +61,15 @@ function searchIndex(): SearchItem[] {
       })
     }
   }
+  for (const block of blocks) {
+    items.push({
+      kind: "Components",
+      title: `${block.name} block`,
+      sub: block.description,
+      meta: `${site.registryNamespace}/${block.slug}`,
+      href: `/blocks#${block.slug}`,
+    })
+  }
   return items
 }
 
@@ -69,9 +79,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body>
+      <body className="bg-frame">
         <Header />
-        <div id="main" className="pt-[50px]">
+        <div id="main" className="mx-2 mb-2 overflow-x-clip rounded-b-lg rounded-tl-lg bg-background lg:rounded-tr-lg">
           {children}
         </div>
         <SearchPalette items={searchIndex()} />

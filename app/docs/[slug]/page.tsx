@@ -77,13 +77,13 @@ export default async function DocPage({ params }: { params: Promise<{ slug: stri
   return (
     <div className="grid lg:grid-cols-[260px_minmax(0,1fr)] xl:grid-cols-[260px_minmax(0,1fr)_240px]">
       <aside className="hidden border-r border-border lg:block">
-        <div className="sticky top-[50px] max-h-[calc(100svh-50px)] overflow-y-auto px-6 py-10">
+        <div className="sticky top-header max-h-[calc(100svh-var(--header))] overflow-y-auto px-6 py-10">
           <Sidebar current={doc.slug} />
         </div>
       </aside>
 
       <main className="min-w-0">
-        <div className="sticky top-[50px] z-20 flex items-stretch justify-between border-b border-border bg-card lg:hidden">
+        <div className="sticky top-header z-20 flex items-stretch justify-between border-b border-border bg-card lg:hidden">
           <p className="m-0 flex items-center px-6 py-3 text-sm text-muted-foreground">
             {doc.section}&nbsp;&nbsp;/&nbsp;&nbsp;<span className="font-medium text-foreground">{doc.title}</span>
           </p>
@@ -167,7 +167,7 @@ export default async function DocPage({ params }: { params: Promise<{ slug: stri
       </main>
 
       <aside className="hidden xl:block">
-        <div className="sticky top-[50px] flex flex-col gap-10 px-6 py-[72px]">
+        <div className="sticky top-header flex flex-col gap-10 px-6 py-[72px]">
           {headings.length > 0 && (
             <nav aria-label="On this page" className="flex flex-col">
               <p className="m-0 mb-3 text-[13px] text-muted-foreground">On this page</p>

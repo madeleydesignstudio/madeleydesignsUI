@@ -15,7 +15,7 @@ const principles = [
   ["Our look, your tokens.", "Cream, rules and studio red by default. Every colour, radius and font is a CSS variable mapped to shadcn tokens, so one file rethemes it."],
   ["Motion with a job.", "Animation explains a change of state. Every component documents what it does with reduced motion, and does it."],
   ["Accessible first.", "Keyboard paths, focus states and ARIA are written down on every page, and tested before release."],
-  ["Small on purpose.", "The first six need only React and Tailwind. When one needs Motion or GSAP, its page says what it adds."],
+  ["Built on good libraries.", "Motion, dnd-kit, TanStack Table, Base UI and Shiki where they earn it; plain React and CSS where they do not. Each page says what it installs."],
 ]
 
 function Window({ file, children }: { file: string; children: React.ReactNode }) {
@@ -35,7 +35,7 @@ function Window({ file, children }: { file: string; children: React.ReactNode })
 }
 
 export default function Home() {
-  const featured = ["pixel-wipe", "ruled-reveal", "pipeline", "receipt-panel", "currency-switch", "drawing-register"]
+  const featured = ["kanban", "data-table", "code-panel", "number-ticker", "pixel-wipe", "pipeline"]
     .map((slug) => liveComponents.find((entry) => entry.slug === slug))
     .filter((entry) => entry !== undefined)
 
@@ -43,7 +43,7 @@ export default function Home() {
     <>
       <main>
         {/* Hero */}
-        <section className="grid border-b border-border lg:min-h-[calc(100svh-50px)] lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
+        <section className="grid border-b border-border lg:min-h-[calc(100svh-var(--header)-0.5rem)] lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
           <div className="flex flex-col justify-center gap-7 px-6 py-16 md:px-[60px] md:py-24">
             <h1 className="m-0 max-w-[13ch] text-[clamp(3rem,6.4vw,5.6rem)] leading-[0.95] font-bold tracking-[-0.035em]">
               Components for software that does real work.
@@ -96,11 +96,11 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Six to start with */}
+        {/* Start here */}
         <section aria-labelledby="featured" className="flex flex-col gap-12 px-6 py-20 md:px-[60px] md:py-28">
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
             <h2 id="featured" className="m-0 text-[clamp(2rem,3.5vw,3rem)] leading-[1.1] font-bold tracking-[-0.025em]">
-              Six to start with.
+              Start here.
             </h2>
             <div className="flex max-w-[520px] flex-col gap-3 md:items-end md:text-right">
               <p className="m-0 text-lg leading-relaxed md:text-left">

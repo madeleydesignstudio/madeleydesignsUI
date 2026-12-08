@@ -10,10 +10,12 @@ import { cn } from "@/lib/utils"
 
 import { Arrow, Chevron, Mark, SearchIcon } from "./icons"
 import { openSearch } from "./search"
-import { ThemeSegmented, ThemeSwitch } from "./theme"
+import { ThemeSegmented, ThemeToggle } from "./theme"
 
 const nav = [
+  { label: "Home", href: "/", match: (path: string) => path === "/" },
   { label: "Components", href: "/components", match: (path: string) => path.startsWith("/components") },
+  { label: "Blocks", href: "/blocks", match: (path: string) => path.startsWith("/blocks") },
   {
     label: "Docs",
     href: "/docs/introduction",
@@ -33,6 +35,10 @@ export function Wordmark() {
   )
 }
 
+/**
+ * The header is a tab cut from the page sheet: links sit on the sheet,
+ * everything else sits on the frame around it.
+ */
 export function Header() {
   const pathname = usePathname()
   const [menu, setMenu] = useState(false)
@@ -50,84 +56,101 @@ export function Header() {
       >
         Skip to content
       </a>
-      <header className="fixed inset-x-0 top-0 z-40 flex h-[50px] items-stretch border-b border-border bg-background">
-        <Link href="/" className="flex items-center px-5 no-underline md:px-6" aria-label={`${site.name} home`}>
+      <header className="sticky top-0 z-40 flex h-header items-stretch bg-frame px-2 pt-2">
+        <Link
+          href="/"
+          className="flex items-center pr-5 pl-3 no-underline md:pr-6 md:pl-4"
+          aria-label={`${site.name} home`}
+        >
           <Wordmark />
         </Link>
-        <nav aria-label="Main" className="ml-auto hidden items-stretch lg:flex">
-          {nav.map((item) => {
-            const current = item.match(pathname)
-            return (
-              <Link
-                key={item.label}
-                href={item.href}
-                aria-current={current ? "page" : undefined}
-                className={cn(
-                  "flex items-center border-l border-border px-5 text-sm font-medium no-underline transition-colors duration-150 focus-visible:-outline-offset-2",
-                  current ? "bg-card text-primary-text shadow-[inset_0_-2px_0_var(--primary)]" : "hover:bg-card"
-                )}
-              >
-                {item.label}
-              </Link>
-            )
-          })}
+
+        <div className="relative flex items-center gap-0.5 rounded-t-lg bg-background px-1.5 max-lg:ml-auto lg:px-2">
+          {/* Concave corner where the tab meets the sheet on the left. */}
+          <span
+            aria-hidden="true"
+            className="absolute bottom-0 -left-2 size-2 bg-[radial-gradient(circle_at_0_0,transparent_0.5rem,var(--background)_calc(0.5rem+0.5px))]"
+          />
+          <nav aria-label="Main" className="hidden items-center gap-0.5 lg:flex">
+            {nav.map((item) => {
+              const current = item.match(pathname)
+              return (
+                <Link
+                  key={item.label}
+                  href={item.href}
+                  aria-current={current ? "page" : undefined}
+                  className={cn(
+                    "rounded-md px-3 py-1.5 text-sm no-underline transition-colors duration-150",
+                    current
+                      ? "bg-frame/80 font-medium text-foreground"
+                      : "text-muted-foreground hover:bg-frame/40 hover:text-foreground"
+                  )}
+                >
+                  {item.label}
+                </Link>
+              )
+            })}
+          </nav>
           <button
             type="button"
             onClick={openSearch}
-            className="flex cursor-pointer items-center gap-3 border-l border-border px-5 text-sm text-muted-foreground transition-colors duration-150 hover:bg-card focus-visible:-outline-offset-2"
+            aria-label="Search components (⌘K)"
+            className="grid size-8 cursor-pointer place-items-center rounded-md text-muted-foreground transition-colors duration-150 hover:bg-frame/40 hover:text-foreground lg:ml-1.5"
           >
-            Search components
-            <kbd className="rounded-sm border border-border bg-card px-1.5 font-mono text-[11px]">⌘K</kbd>
+            <SearchIcon />
           </button>
+          <button
+            type="button"
+            aria-expanded={menu}
+            aria-controls="mobile-menu"
+            aria-label={menu ? "Close menu" : "Open menu"}
+            onClick={() => setMenu((value) => !value)}
+            className={cn(
+              "grid size-8 cursor-pointer place-items-center rounded-md lg:hidden",
+              menu ? "bg-foreground text-background" : "hover:bg-frame/40"
+            )}
+          >
+            <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="size-4">
+              {menu ? (
+                <path d="M2 2L14 14M14 2L2 14" stroke="currentColor" strokeWidth="1.5" />
+              ) : (
+                <path d="M1 3.5H15M1 8H15M1 12.5H15" stroke="currentColor" strokeWidth="1.5" />
+              )}
+            </svg>
+          </button>
+          {/* The shoulder: an S-curve from the tab down to the sheet. */}
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 64 48"
+            preserveAspectRatio="none"
+            className="absolute top-0 left-full hidden h-full w-16 lg:block"
+          >
+            <path d="M0 0C30 0 30 48 64 48H0Z" fill="var(--background)" />
+          </svg>
+        </div>
+
+        <div className="ml-auto hidden items-center gap-1 pr-2 pl-20 text-sm lg:flex">
           <a
             href={site.github}
-            className="flex items-center gap-2 border-l border-border px-5 text-sm font-medium no-underline transition-colors duration-150 hover:bg-card focus-visible:-outline-offset-2"
+            className="flex items-center gap-2 rounded-md px-3 py-1.5 no-underline transition-colors duration-150 hover:bg-background/60"
           >
-            GitHub <span className="font-mono text-xs font-normal text-muted-foreground">MIT</span>
+            GitHub <span className="font-mono text-xs text-muted-foreground">MIT</span>
           </a>
-          <div className="flex items-center border-l border-border px-4">
-            <ThemeSwitch />
-          </div>
-        </nav>
-        <a
-          href={site.getYourSoftware}
-          className="hidden items-center gap-3 bg-primary px-6 text-sm text-primary-foreground lowercase no-underline transition-colors duration-150 [--ring:var(--primary-foreground)] hover:bg-primary-deep focus-visible:-outline-offset-4 lg:flex"
-        >
-          get your software <Arrow />
-        </a>
-        <button
-          type="button"
-          onClick={openSearch}
-          aria-label="Search"
-          className="ml-auto grid w-[50px] cursor-pointer place-items-center border-l border-border lg:hidden"
-        >
-          <SearchIcon />
-        </button>
-        <button
-          type="button"
-          aria-expanded={menu}
-          aria-controls="mobile-menu"
-          aria-label={menu ? "Close menu" : "Open menu"}
-          onClick={() => setMenu((value) => !value)}
-          className={cn(
-            "grid w-[50px] cursor-pointer place-items-center border-l border-border lg:hidden",
-            menu && "bg-foreground text-background"
-          )}
-        >
-          <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="size-4">
-            {menu ? (
-              <path d="M2 2L14 14M14 2L2 14" stroke="currentColor" strokeWidth="1.5" />
-            ) : (
-              <path d="M1 3.5H15M1 8H15M1 12.5H15" stroke="currentColor" strokeWidth="1.5" />
-            )}
-          </svg>
-        </button>
+          <ThemeToggle />
+          <span aria-hidden="true" className="mx-2 h-4 w-px bg-foreground/20" />
+          <a
+            href={site.getYourSoftware}
+            className="flex items-center gap-2 rounded-md px-3 py-1.5 font-medium text-primary-text no-underline transition-colors duration-150 hover:bg-background/60"
+          >
+            Get your software <Arrow />
+          </a>
+        </div>
       </header>
 
       {menu && (
         <div
           id="mobile-menu"
-          className="fixed inset-x-0 top-[50px] bottom-0 z-40 flex flex-col bg-background lg:hidden"
+          className="fixed inset-x-2 top-header bottom-2 z-40 flex flex-col rounded-b-lg rounded-tl-lg bg-background lg:hidden"
         >
           <div className="flex flex-1 flex-col gap-5 overflow-y-auto px-6 pt-5 pb-6">
             <button
