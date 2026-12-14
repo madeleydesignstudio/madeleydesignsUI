@@ -54,6 +54,30 @@ export const blocks: BlockEntry[] = [
     uses: ["code-panel"],
     libraries: ["Shiki"],
   },
+  {
+    slug: "enquiry",
+    name: "Enquiry",
+    category: "Websites",
+    description: "One question at a time, with the brief and a rough estimate filling in beside it.",
+    uses: ["conversational-form", "receipt-panel"],
+    libraries: [],
+  },
+  {
+    slug: "programme",
+    name: "Programme",
+    category: "Applications",
+    description: "A job's weeks: how many are in, how many are left, and the bars.",
+    uses: ["gantt", "stepped-strip", "number-ticker", "status-pill"],
+    libraries: ["motion"],
+  },
+  {
+    slug: "beam-check",
+    name: "Beam Check",
+    category: "Applications",
+    description: "A simply supported beam under a uniform load, checked against its capacity.",
+    uses: ["calc-readout", "measure-ruler", "status-pill"],
+    libraries: [],
+  },
 ]
 
 export const blockCategories: BlockCategory[] = ["Applications", "Websites"]

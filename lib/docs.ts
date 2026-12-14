@@ -1,5 +1,6 @@
 import { catalogue, site, type Status } from "@/lib/site"
 import { libraryDocs } from "./docs-library"
+import { nextDocs } from "./docs-next"
 
 /*
  * Every docs page is a list of blocks. The page renders them as HTML and
@@ -545,7 +546,7 @@ const components: Doc[] = [
 export const docSections: Section[] = ["Get started", "Motion", "Interface", "Forms", "Data", "Code", "Engineering"]
 
 // Sorted by section so Previous and Next follow the sidebar.
-export const docs: Doc[] = [...gettingStarted, ...components, ...libraryDocs].sort(
+export const docs: Doc[] = [...gettingStarted, ...components, ...libraryDocs, ...nextDocs].sort(
   (a, b) => docSections.indexOf(a.section) - docSections.indexOf(b.section)
 )
 

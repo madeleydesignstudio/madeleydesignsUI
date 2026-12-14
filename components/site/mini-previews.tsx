@@ -14,6 +14,17 @@ import { Pipeline, PipelineStep } from "@/registry/madeleydesigns/pipeline/pipel
 import { PixelWipe } from "@/registry/madeleydesigns/pixel-wipe/pixel-wipe"
 import { ReceiptPanel, ReceiptRow, ReceiptRows, ReceiptTotal } from "@/registry/madeleydesigns/receipt-panel/receipt-panel"
 import { RuledReveal, RuledRevealCell } from "@/registry/madeleydesigns/ruled-reveal/ruled-reveal"
+import { RivetGrid } from "@/registry/madeleydesigns/rivet-grid/rivet-grid"
+import { SteppedStrip } from "@/registry/madeleydesigns/stepped-strip/stepped-strip"
+import { RuledCell, RuledCells } from "@/registry/madeleydesigns/ruled-cells/ruled-cells"
+import { DialogSheet, DialogStack } from "@/registry/madeleydesigns/dialog-stack/dialog-stack"
+import { ConversationalForm } from "@/registry/madeleydesigns/conversational-form/conversational-form"
+import { Dropzone } from "@/registry/madeleydesigns/dropzone/dropzone"
+import { Gantt } from "@/registry/madeleydesigns/gantt/gantt"
+import { ContributionGraph } from "@/registry/madeleydesigns/contribution-graph/contribution-graph"
+import { FileTree } from "@/registry/madeleydesigns/file-tree/file-tree"
+import { CalcField, CalcReadout } from "@/registry/madeleydesigns/calc-readout/calc-readout"
+import { Dimension, MeasureRuler } from "@/registry/madeleydesigns/measure-ruler/measure-ruler"
 
 // The stepped edge of a wipe mid-sweep: red behind, coral and peach leading.
 const STAIR = [
@@ -159,6 +170,92 @@ export function MiniPreview({ slug }: { slug: string }) {
       return <TableMini />
     case "code-panel":
       return <CodeSketch />
+    case "rivet-grid":
+      return <RivetGrid columns={5} rows={3} label="Rivet grid" className="h-40 w-full" />
+    case "stepped-strip":
+      return <SteppedStrip progress={0.62} steps={18} label="Programme" className="w-full justify-center" />
+    case "ruled-cells":
+      return (
+        <RuledCells columns={3} className="w-full">
+          {["Shape", "Build", "Support"].map((title) => (
+            <RuledCell key={title} className="px-3 py-4">
+              <span className="text-sm font-medium">{title}</span>
+            </RuledCell>
+          ))}
+        </RuledCells>
+      )
+    case "dialog-stack":
+      return (
+        <DialogStack index={1} label="Enquiry" className="w-full">
+          <DialogSheet title="Scope" className="p-4">
+            <p className="m-0 text-sm text-muted-foreground">A fixed-price sprint.</p>
+          </DialogSheet>
+          <DialogSheet title="Fee" className="p-4">
+            <p className="m-0 text-sm text-muted-foreground">£6,000 to start.</p>
+          </DialogSheet>
+        </DialogStack>
+      )
+    case "conversational-form":
+      return (
+        <ConversationalForm
+          className="w-full [&_legend]:text-xl"
+          questions={[{ name: "building", label: "What are you building?", options: [
+            { value: "software", label: "Custom software" },
+            { value: "site", label: "A website" },
+          ] }]}
+        />
+      )
+    case "dropzone":
+      return (
+        <Dropzone
+          className="w-full"
+          label="Drop drawings"
+          hint="PDF or DWG"
+          files={[{ id: "s-101", name: "S-101.pdf", size: 240_000, progress: 0.7 }]}
+        />
+      )
+    case "gantt":
+      return (
+        <Gantt
+          caption="Steel package"
+          today={2}
+          weeks={["W1", "W2", "W3", "W4", "W5", "W6"]}
+          tasks={[
+            { id: "survey", name: "Survey", start: 0, weeks: 2 },
+            { id: "design", name: "Design", start: 1, weeks: 3 },
+            { id: "steel", name: "Steel", start: 3, weeks: 3 },
+          ]}
+          className="[&_table]:min-w-0"
+        />
+      )
+    case "contribution-graph":
+      return <ContributionMini />
+    case "file-tree":
+      return (
+        <FileTree
+          className="w-full"
+          label="Project files"
+          defaultValue="drawings/S-101.pdf"
+          nodes={[
+            { name: "drawings", children: [{ name: "S-101.pdf" }, { name: "S-102.pdf" }] },
+            { name: "brief.md" },
+          ]}
+        />
+      )
+    case "calc-readout":
+      return (
+        <CalcReadout label="Utilisation" value="0.82" check="pass" checkLabel="Limit 1.00" className="w-full">
+          <CalcField label="Moment" unit="kNm" defaultValue="210" readOnly />
+          <CalcField label="Capacity" unit="kNm" defaultValue="256" readOnly />
+        </CalcReadout>
+      )
+    case "measure-ruler":
+      return (
+        <div className="flex w-full flex-col gap-6">
+          <Dimension label="8.40 m" />
+          <MeasureRuler length={10} unit="m" segments={4} />
+        </div>
+      )
     default:
       return null
   }
@@ -224,6 +321,16 @@ function TableMini() {
       className="[&_table]:min-w-0 [&_td]:py-2 [&_td]:text-sm"
     />
   )
+}
+
+function ContributionMini() {
+  const days = Array.from({ length: 7 * 14 }, (_, index) => {
+    const date = new Date(Date.UTC(2026, 0, 5 + index))
+    const month = String(date.getUTCMonth() + 1).padStart(2, "0")
+    const day = String(date.getUTCDate()).padStart(2, "0")
+    return { date: `${date.getUTCFullYear()}-${month}-${day}`, count: index % 6 === 0 ? 0 : index % 5 }
+  })
+  return <ContributionGraph label="Drawings issued" days={days} className="w-full" />
 }
 
 function CodeSketch() {

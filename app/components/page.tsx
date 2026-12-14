@@ -6,7 +6,7 @@ import { catalogue, categories, liveComponents } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Components",
-  description: "Every madeleydesignsUI component, sorted by the job it does: motion, interface and engineering.",
+  description: "Every madeleydesignsUI component, sorted by the job it does.",
 }
 
 export default function ComponentsPage() {
@@ -22,13 +22,16 @@ export default function ComponentsPage() {
             </h1>
           </div>
           <p className="m-0 max-w-[30rem] text-lg leading-relaxed">
-            {liveComponents.length} ready to install, {upcoming.length} more in the works. Sorted by the job they do.
+            {upcoming.length > 0
+              ? `${liveComponents.length} ready to install, ${upcoming.length} more in the works. `
+              : `${liveComponents.length} ready to install. `}
+            Sorted by the job they do.
           </p>
         </div>
 
         <CatalogueGrid entries={liveComponents} categories={categories} />
 
-        <section id="next" aria-labelledby="next-title" className="flex scroll-mt-24 flex-col gap-8">
+        {upcoming.length > 0 && <section id="next" aria-labelledby="next-title" className="flex scroll-mt-24 flex-col gap-8">
           <div className="flex items-baseline justify-between border-b border-foreground/80 pb-4">
             <h2 id="next-title" className="m-0 text-[32px] leading-[1.1] font-bold tracking-[-0.02em]">
               Coming next.
@@ -52,7 +55,7 @@ export default function ComponentsPage() {
               </div>
             ))}
           </div>
-        </section>
+        </section>}
       </main>
       <Footer />
     </>

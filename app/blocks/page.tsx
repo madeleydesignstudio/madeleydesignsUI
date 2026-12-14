@@ -11,7 +11,7 @@ import { catalogue } from "@/lib/site"
 export const metadata: Metadata = {
   title: "Blocks",
   description:
-    "Whole sections built from madeleydesignsUI components: a project board, a drawing schedule, pricing, a hero and a code example.",
+    "Whole sections built from madeleydesignsUI components: a board, a schedule, an enquiry, a programme, a beam check, pricing and a hero.",
 }
 
 const nameOf = (slug: string) => catalogue.find((entry) => entry.slug === slug)?.name ?? slug
@@ -78,8 +78,12 @@ export default function BlocksPage() {
                           {index < block.uses.length - 1 ? "," : ""}
                         </span>
                       ))}
-                      <span aria-hidden="true">·</span>
-                      <span className="font-mono text-xs">{block.libraries.join(", ")}</span>
+                      {block.libraries.length > 0 && (
+                        <>
+                          <span aria-hidden="true">·</span>
+                          <span className="font-mono text-xs">{block.libraries.join(", ")}</span>
+                        </>
+                      )}
                     </p>
                   </div>
                   <div className="flex w-full max-w-[480px] shrink-0 items-center gap-3 rounded-md bg-code py-2.5 pr-2.5 pl-4 font-mono text-[13px] text-code-foreground">

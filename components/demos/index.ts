@@ -28,6 +28,28 @@ import KanbanDemo from "./kanban-demo"
 import kanbanSource from "./kanban-demo.tsx?raw"
 import DataTableDemo from "./data-table-demo"
 import dataTableSource from "./data-table-demo.tsx?raw"
+import RivetGridDemo from "./rivet-grid-demo"
+import rivetGridSource from "./rivet-grid-demo.tsx?raw"
+import SteppedStripDemo from "./stepped-strip-demo"
+import steppedStripSource from "./stepped-strip-demo.tsx?raw"
+import RuledCellsDemo from "./ruled-cells-demo"
+import ruledCellsSource from "./ruled-cells-demo.tsx?raw"
+import DialogStackDemo from "./dialog-stack-demo"
+import dialogStackSource from "./dialog-stack-demo.tsx?raw"
+import ConversationalFormDemo from "./conversational-form-demo"
+import conversationalFormSource from "./conversational-form-demo.tsx?raw"
+import DropzoneDemo from "./dropzone-demo"
+import dropzoneSource from "./dropzone-demo.tsx?raw"
+import GanttDemo from "./gantt-demo"
+import ganttSource from "./gantt-demo.tsx?raw"
+import ContributionGraphDemo from "./contribution-graph-demo"
+import contributionGraphSource from "./contribution-graph-demo.tsx?raw"
+import FileTreeDemo from "./file-tree-demo"
+import fileTreeSource from "./file-tree-demo.tsx?raw"
+import CalcReadoutDemo from "./calc-readout-demo"
+import calcReadoutSource from "./calc-readout-demo.tsx?raw"
+import MeasureRulerDemo from "./measure-ruler-demo"
+import measureRulerSource from "./measure-ruler-demo.tsx?raw"
 
 // Demo files import from "@/registry/madeleydesigns/x/x"; installed code
 // lives at "@/components/ui/x", so show that path in the Code tab.
@@ -49,4 +71,15 @@ export const demos: Record<string, { Demo: ComponentType; source: string }> = {
   "combobox": { Demo: ComboboxDemo as ComponentType, source: asInstalled(comboboxSource) },
   "kanban": { Demo: KanbanDemo as ComponentType, source: asInstalled(kanbanSource) },
   "data-table": { Demo: DataTableDemo as ComponentType, source: asInstalled(dataTableSource) },
+  "rivet-grid": { Demo: RivetGridDemo as ComponentType, source: asInstalled(rivetGridSource) },
+  "stepped-strip": { Demo: SteppedStripDemo as ComponentType, source: asInstalled(steppedStripSource) },
+  "ruled-cells": { Demo: RuledCellsDemo as ComponentType, source: asInstalled(ruledCellsSource) },
+  "dialog-stack": { Demo: DialogStackDemo as ComponentType, source: asInstalled(dialogStackSource) },
+  "conversational-form": { Demo: ConversationalFormDemo as ComponentType, source: asInstalled(conversationalFormSource) },
+  dropzone: { Demo: DropzoneDemo as ComponentType, source: asInstalled(dropzoneSource) },
+  gantt: { Demo: GanttDemo as ComponentType, source: asInstalled(ganttSource) },
+  "contribution-graph": { Demo: ContributionGraphDemo as ComponentType, source: asInstalled(contributionGraphSource) },
+  "file-tree": { Demo: FileTreeDemo as ComponentType, source: asInstalled(fileTreeSource) },
+  "calc-readout": { Demo: CalcReadoutDemo as ComponentType, source: asInstalled(calcReadoutSource) },
+  "measure-ruler": { Demo: MeasureRulerDemo as ComponentType, source: asInstalled(measureRulerSource) },
 }

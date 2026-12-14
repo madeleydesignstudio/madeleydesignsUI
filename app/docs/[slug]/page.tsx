@@ -60,9 +60,11 @@ function Sidebar({ current }: { current: string }) {
             })}
         </div>
       ))}
-      <Link href="/components#next" className="text-[13px] text-muted-foreground no-underline hover:text-foreground">
-        {comingNext} more coming
-      </Link>
+      {comingNext > 0 && (
+        <Link href="/components#next" className="text-[13px] text-muted-foreground no-underline hover:text-foreground">
+          {comingNext} more coming
+        </Link>
+      )}
     </nav>
   )
 }

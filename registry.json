@@ -409,6 +409,104 @@
       }
     },
     {
+      "name": "rivet-grid",
+      "type": "registry:ui",
+      "title": "Rivet Grid",
+      "description": "A hairline grid whose 7px rivets lean toward the pointer, and sit still with reduced motion.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/rivet-grid/rivet-grid.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "stepped-strip",
+      "type": "registry:ui",
+      "title": "Stepped Strip",
+      "description": "A row of red pixels that fills in steps, from a value or from scroll. Already full with reduced motion.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/stepped-strip/stepped-strip.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "ruled-cells",
+      "type": "registry:ui",
+      "title": "Ruled Cells",
+      "description": "Equal cells that share their hairlines. One column on a phone, then two, three or four.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/ruled-cells/ruled-cells.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "dialog-stack",
+      "type": "registry:ui",
+      "title": "Dialog Stack",
+      "description": "Steps stacked like sheets of paper. Only the front sheet is in the tab order.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/dialog-stack/dialog-stack.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "conversational-form",
+      "type": "registry:ui",
+      "title": "Conversational Form",
+      "description": "One question on screen at a time, with every field still in a real form underneath.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/conversational-form/conversational-form.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "dropzone",
+      "type": "registry:ui",
+      "title": "Dropzone",
+      "description": "Drop drawings and briefs, or choose them. Progress is yours to draw; this does not upload.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/dropzone/dropzone.tsx", "type": "registry:ui" }],
+      "cssVars": {
+        "theme": { "color-primary-text": "var(--primary-text)" },
+        "light": { "primary-text": "#ba0000" },
+        "dark": { "primary-text": "#ee7c6c" }
+      }
+    },
+    {
+      "name": "gantt",
+      "type": "registry:ui",
+      "title": "Gantt",
+      "description": "Programme bars on a week grid. The row says the range; the bar repeats it.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/gantt/gantt.tsx", "type": "registry:ui" }],
+      "cssVars": {
+        "theme": { "color-primary-text": "var(--primary-text)" },
+        "light": { "primary-text": "#ba0000" },
+        "dark": { "primary-text": "#ee7c6c" }
+      }
+    },
+    {
+      "name": "contribution-graph",
+      "type": "registry:ui",
+      "title": "Contribution Graph",
+      "description": "A stretch of days as squares, Monday to Sunday, darker red when the day was busier.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/contribution-graph/contribution-graph.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "file-tree",
+      "type": "registry:ui",
+      "title": "File Tree",
+      "description": "Folders and files in one tab stop. Arrows move, Right opens a folder, Left closes it.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/file-tree/file-tree.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "calc-readout",
+      "type": "registry:ui",
+      "title": "Calc Readout",
+      "description": "Inputs, a result with its unit, and a pass or fail written out beside a mark.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/calc-readout/calc-readout.tsx", "type": "registry:ui" }]
+    },
+    {
+      "name": "measure-ruler",
+      "type": "registry:ui",
+      "title": "Measure Ruler",
+      "description": "A graphic scale, and a dimension line with the length written on it.",
+      "registryDependencies": ["utils"],
+      "files": [{ "path": "registry/madeleydesigns/measure-ruler/measure-ruler.tsx", "type": "registry:ui" }]
+    },
+    {
       "name": "project-board",
       "type": "registry:block",
       "title": "Project Board",
@@ -473,6 +571,57 @@
       "files": [
         {
           "path": "registry/blocks/pricing/pricing.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "enquiry",
+      "type": "registry:block",
+      "title": "Enquiry",
+      "description": "One question at a time, with the brief and a rough estimate filling in beside it.",
+      "registryDependencies": [
+        "https://ui.madeleydesignstudio.com/r/conversational-form.json",
+        "https://ui.madeleydesignstudio.com/r/receipt-panel.json"
+      ],
+      "files": [
+        {
+          "path": "registry/blocks/enquiry/enquiry.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "programme",
+      "type": "registry:block",
+      "title": "Programme",
+      "description": "A job's weeks: how many are in, how many are left, and the bars.",
+      "registryDependencies": [
+        "https://ui.madeleydesignstudio.com/r/gantt.json",
+        "https://ui.madeleydesignstudio.com/r/stepped-strip.json",
+        "https://ui.madeleydesignstudio.com/r/number-ticker.json",
+        "https://ui.madeleydesignstudio.com/r/status-pill.json"
+      ],
+      "files": [
+        {
+          "path": "registry/blocks/programme/programme.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "beam-check",
+      "type": "registry:block",
+      "title": "Beam Check",
+      "description": "A simply supported beam under a uniform load, checked against its capacity.",
+      "registryDependencies": [
+        "https://ui.madeleydesignstudio.com/r/calc-readout.json",
+        "https://ui.madeleydesignstudio.com/r/measure-ruler.json",
+        "https://ui.madeleydesignstudio.com/r/status-pill.json"
+      ],
+      "files": [
+        {
+          "path": "registry/blocks/beam-check/beam-check.tsx",
           "type": "registry:component"
         }
       ]
