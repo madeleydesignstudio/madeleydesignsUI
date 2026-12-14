@@ -1,0 +1,94 @@
+registry/madeleydesigns/dialog-stack/dialog-stack.tsx
+  s_1a650198f70cf0::t_6a7a05f100a414 1-72
+registry/madeleydesigns/gantt/gantt.tsx
+  s_1a650198f70cf0::t_96f51a1da12a9b 1-124
+components/ui/dialog-stack.tsx
+  s_1a650198f70cf0::t_315ee727049e60 1-2
+components/demos/ruled-cells-demo.tsx
+  s_1a650198f70cf0::t_a11487675fdc7e 1-22
+components/ui/calc-readout.tsx
+  s_1a650198f70cf0::t_fdd044d269c530 1-2
+components/demos/stepped-strip-demo.tsx
+  s_1a650198f70cf0::t_4153a6237b21cd 1-25
+registry/madeleydesigns/stepped-strip/stepped-strip.tsx
+  s_1a650198f70cf0::t_cce10f4ed84c28 1-106
+registry/madeleydesigns/ruled-cells/ruled-cells.tsx
+  s_1a650198f70cf0::t_b0d7d8a7212b07 1-37
+components/demos/gantt-demo.tsx
+  s_1a650198f70cf0::t_d3a4027f0c0de1 1-16
+components/ui/contribution-graph.tsx
+  s_1a650198f70cf0::t_b8ee6a215ac95a 1-2
+registry/madeleydesigns/dropzone/dropzone.tsx
+  s_1a650198f70cf0::t_ead5a6a509a593 1-140
+  s_1a650198f70cf0::t_46de11440c61d4 141-143
+registry/blocks/enquiry/enquiry.tsx
+  s_1a650198f70cf0::t_fc3022c6cc8658 1-116
+registry/madeleydesigns/file-tree/file-tree.tsx
+  s_1a650198f70cf0::t_becad516743abc 1-225
+components/ui/stepped-strip.tsx
+  s_1a650198f70cf0::t_5420ab7bd31f32 1-2
+components/demos/conversational-form-demo.tsx
+  s_1a650198f70cf0::t_4963331a49fe76 1-80
+registry/blocks/programme/programme.tsx
+  s_1a650198f70cf0::t_84a79b013f0cfa 1-57
+components/ui/dropzone.tsx
+  s_1a650198f70cf0::t_b901f4695aeb0e 1-2
+components/demos/file-tree-demo.tsx
+  s_1a650198f70cf0::t_ff227ca9e7d9e1 1-27
+components/demos/rivet-grid-demo.tsx
+  s_1a650198f70cf0::t_4f6a9261e7b602 1-13
+registry/madeleydesigns/measure-ruler/measure-ruler.tsx
+  s_1a650198f70cf0::t_fe0f2e4f41e256 1-73
+components/demos/dialog-stack-demo.tsx
+  s_1a650198f70cf0::t_f8b7b864d45086 1-44
+components/demos/calc-readout-demo.tsx
+  s_1a650198f70cf0::t_891d530cb916de 1-26
+components/ui/ruled-cells.tsx
+  s_1a650198f70cf0::t_2d6726cf05ba65 1-2
+registry/madeleydesigns/rivet-grid/rivet-grid.tsx
+  s_1a650198f70cf0::t_9ef141b6b111e1 1-100
+registry/madeleydesigns/conversational-form/conversational-form.tsx
+  s_1a650198f70cf0::t_ccff923bf4c6a0 1-178
+  s_1a650198f70cf0::t_f186398d0e1c75 179-181
+registry/madeleydesigns/contribution-graph/contribution-graph.tsx
+  s_1a650198f70cf0::t_5b97bb08d6bba3 1-123
+  s_1a650198f70cf0::t_660cc3e09a1eb8 124-125
+components/demos/contribution-graph-demo.tsx
+  s_1a650198f70cf0::t_04e53ae1e6f1e6 1-26
+components/demos/measure-ruler-demo.tsx
+  s_1a650198f70cf0::t_ed2c67342d8798 1-15
+registry/madeleydesigns/calc-readout/calc-readout.tsx
+  s_1a650198f70cf0::t_89625da705d41f 1-80
+components/ui/rivet-grid.tsx
+  s_1a650198f70cf0::t_d105b901a4deb6 1-2
+components/ui/conversational-form.tsx
+  s_1a650198f70cf0::t_5c8cf503520f97 1-2
+components/ui/gantt.tsx
+  s_1a650198f70cf0::t_2a68181d3e4fc6 1-2
+components/ui/measure-ruler.tsx
+  s_1a650198f70cf0::t_a0c3e738167afa 1-2
+registry/blocks/beam-check/beam-check.tsx
+  s_1a650198f70cf0::t_e8d165ead68bcb 1-73
+components/demos/dropzone-demo.tsx
+  s_1a650198f70cf0::t_8bd0da9836d714 1-49
+lib/docs-next.ts
+  s_1a650198f70cf0::t_7f9840abdfcbff 1-468
+components/ui/file-tree.tsx
+  s_1a650198f70cf0::t_5608ac9f34fbea 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "191c514d827b31998132f2645cbf2d787af416be",
+  "prompts": {},
+  "sessions": {
+    "s_1a650198f70cf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "77173ec3-8029-4cd5-8350-a7835bc25ebd",
+        "model": "unknown"
+      },
+      "human_author": "danielcmadeley <daniel@madeleydesignstudio.org>"
+    }
+  }
+}
